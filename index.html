@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raju's Momos Wala</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:#fff;
+scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(0,0,0,0.8);
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+z-index:1000;
+}
+
+header h1{
+color:#ff3c00;
+}
+
+nav a{
+color:#fff;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff3c00;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url('https://images.unsplash.com/photo-1604908176997-125f25cc6f3d');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:50px;
+}
+
+.hero p{
+margin:15px 0;
+}
+
+/* BUTTON */
+.btn{
+padding:12px 25px;
+background:#ff3c00;
+color:#fff;
+text-decoration:none;
+border-radius:5px;
+transition:0.3s;
+display:inline-block;
+}
+
+.btn:hover{
+background:#ff1a00;
+transform:scale(1.05);
+}
+
+/* SECTIONS */
+section{
+padding:80px 50px;
+}
+
+/* ABOUT */
+.about{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.about img{
+width:100%;
+max-width:400px;
+border-radius:10px;
+}
+
+/* MENU */
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+/* REVIEWS */
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.review-card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-10px);
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.profile img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.profile h4 {
+    margin: 0;
+}
+
+.stars {
+    color: gold;
+    font-size: 14px;
+}
+
+.stars span {
+    color: #aaa;
+    margin-left: 5px;
+}
+
+.review-card p {
+    color: #ccc;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CONTACT */
+.contact{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+}
+
+iframe{
+width:100%;
+height:300px;
+border:none;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero h2{
+font-size:30px;
+}
+header{
+flex-direction:column;
+text-align:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Raju's Momos Wala</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div data-aos="fade-up">
+<h2>Hot & Spicy Fire Momos 🔥</h2>
+<p>Premium Street Taste in Karnataka</p>
+<a href="#menu" class="btn">Order Now</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="about" data-aos="fade-right">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<div>
+<h2>About Us</h2>
+<p>We serve fresh, juicy momos with fiery chutney. Experience premium street food like never before.</p>
+<a href="#menu" class="btn">Explore Menu</a>
+</div>
+</div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+<h2 data-aos="fade-up">Our Menu</h2>
+
+<div class="menu">
+
+<div class="card" data-aos="zoom-in">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800" alt="Veg Momos">
+<h3>Veg Momos</h3>
+<p>₹79</p>
+</div>
+
+<div class="card" data-aos="zoom-in">
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800" alt="Chicken Momos">
+<h3>Chicken Momos</h3>
+<p>₹99</p>
+</div>
+
+<div class="card" data-aos="zoom-in">
+<img src="https://images.unsplash.com/photo-1625944230912-5a36b3b7d9c1?w=800" alt="Paneer Momos">
+<h3>Paneer Momos</h3>
+<p>₹109</p>
+</div>
+
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+<h2 data-aos="fade-up">Customer Reviews ⭐</h2>
+
+<div class="reviews-grid">
+
+<!-- REVIEW 1 -->
+<div class="review-card" data-aos="fade-up">
+    <div class="profile">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+        <div>
+            <h4>Arjun Sharma</h4>
+            <div class="stars">★★★★★ <span>5.0</span></div>
+        </div>
+    </div>
+    <p>This is the best place I visited this year 🔥 The momos are insanely tasty and spicy!</p>
+</div>
+
+<!-- REVIEW 2 -->
+<div class="review-card" data-aos="fade-up">
+    <div class="profile">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+        <div>
+            <h4>Priya Nair</h4>
+            <div class="stars">★★★★★ <span>4.8</span></div>
+        </div>
+    </div>
+    <p>I never liked spicy food before… but this place changed my mind ❤️</p>
+</div>
+
+<!-- REVIEW 3 -->
+<div class="review-card" data-aos="fade-up">
+    <div class="profile">
+        <img src="https://randomuser.me/api/portraits/men/12.jpg">
+        <div>
+            <h4>Rahul Verma</h4>
+            <div class="stars">★★★★★ <span>5.0</span></div>
+        </div>
+    </div>
+    <p>Affordable, premium and super clean. Definitely coming again!</p>
+</div>
+
+<!-- REVIEW 4 -->
+<div class="review-card" data-aos="fade-up">
+    <div class="profile">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg">
+        <div>
+            <h4>Sneha Reddy</h4>
+            <div class="stars">★★★★★ <span>4.9</span></div>
+        </div>
+    </div>
+    <p>The chutney is next level 😍 Never tasted something like this!</p>
+</div>
+
+<!-- REVIEW 5 -->
+<div class="review-card" data-aos="fade-up">
+    <div class="profile">
+        <img src="https://randomuser.me/api/portraits/men/55.jpg">
+        <div>
+            <h4>Karan Mehta</h4>
+            <div class="stars">★★★★★ <span>5.0</span></div>
+        </div>
+    </div>
+    <p>Perfect place for evening snacks. Quality + taste = 🔥</p>
+</div>
+
+<!-- REVIEW 6 -->
+<div class="review-card" data-aos="fade-up">
+    <div class="profile">
+        <img src="https://randomuser.me/api/portraits/women/21.jpg">
+        <div>
+            <h4>Ananya Shetty</h4>
+            <div class="stars">★★★★★ <span>4.7</span></div>
+        </div>
+    </div>
+    <p>Best momos in Karnataka, no doubt. Loved every bite!</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 data-aos="fade-up">Contact</h2>
+
+<div class="contact">
+
+<div>
+<p><strong>Address:</strong> Karnataka India 570029</p>
+<p><strong>Phone:</strong> +91 9035357730</p>
+<a href="https://wa.me/919035357730" class="btn">Order on WhatsApp</a>
+</div>
+
+<iframe src="https://maps.google.com/maps?q=Karnataka&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Raju's Momos Wala</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
